@@ -2,7 +2,9 @@
   var time = document.getElementById('launch');
   var timer = document.getElementById('timer');
   var text = document.getElementById('launch-text');
-  var target = Date.parse(time.getAttribute('datetime'));
+  // No date, or one that cannot be read: keep the plain "Launching soon." line.
+  if (!time || !timer || !text) return;
+  var target = Date.parse(time.getAttribute('datetime') || '');
   if (isNaN(target)) return;
 
   var cells = {};
