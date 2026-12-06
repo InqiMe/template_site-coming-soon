@@ -4,7 +4,7 @@
   var text = document.getElementById('launch-text');
   if (!time || !timer || !text) return;
   // If the launch date is empty or the browser cannot read it, the script stops here and the
-  // plain "Launching soon." line stays on the page.
+  // plain line stays on the page as it is written in the HTML.
   var target = Date.parse(time.getAttribute('datetime') || '');
   if (isNaN(target)) return;
 
