@@ -2,8 +2,9 @@
   var time = document.getElementById('launch');
   var timer = document.getElementById('timer');
   var text = document.getElementById('launch-text');
-  // No date, or one that cannot be read: keep the plain "Launching soon." line.
   if (!time || !timer || !text) return;
+  // If the launch date is empty or the browser cannot read it, the script stops here and the
+  // plain "Launching soon." line stays on the page.
   var target = Date.parse(time.getAttribute('datetime') || '');
   if (isNaN(target)) return;
 

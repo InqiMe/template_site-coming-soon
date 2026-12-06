@@ -15,9 +15,11 @@
     </header>
 
     <section class="launch" aria-label="Launch">
-      <!-- Two modes. With no date (as shipped) the page says "Launching soon." With a date, fill in
-           datetime and the text, for example datetime="2027-03-01T09:00:00+01:00" and 1 March 2027,
-           and the page counts down to it. Without JavaScript only this line shows. -->
+      <!-- The page has two modes. While the launch date is empty, as it is now, the page says
+           "Launching soon." To show a countdown instead, put the launch time in the datetime
+           attribute and the date as you want it shown between the time tags, for example
+           datetime="2027-03-01T09:00:00+01:00" and 1 March 2027. With JavaScript switched off,
+           visitors see only this line. -->
       <p id="launch-text">Launching <time id="launch" datetime="">soon</time>.</p>
 
       <dl class="timer" id="timer" role="timer" aria-label="Time remaining until launch" hidden>
