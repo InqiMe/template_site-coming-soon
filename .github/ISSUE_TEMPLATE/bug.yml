@@ -1,0 +1,24 @@
+name: Bug
+description: Something in the template doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong?
+      description: What you see, and what you expected to see.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      description: For example, Firefox on an Android phone.
+    validations:
+      required: true
+  - type: textarea
+    id: changes
+    attributes:
+      label: What did you change in the files?
+      description: For a problem with the countdown, paste the launch line from index.html. Issues are public, so leave out anything you wouldn't publish.
+      render: text

@@ -1,0 +1,11 @@
+name: Wish
+description: Something you would like the template to do.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: wish
+    attributes:
+      label: What would you like it to do?
+      description: Say what you're trying to do with your page and what stops you today.
+    validations:
+      required: true
