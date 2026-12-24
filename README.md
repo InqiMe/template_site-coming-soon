@@ -26,9 +26,10 @@ Open `index.html` and make three changes:
 1. Replace `[YOUR NAME]` in the page title and the heading.
 2. Replace `hello@yourdomain.com` with your own email address.
 3. Decide whether you want a countdown.
-   - To keep "Launching soon.", leave the launch date empty, as it is now:
-     `<time id="launch" datetime="">soon</time>`.
-   - To count down, put the launch time in `datetime`, and the date as you want it shown between the tags:
+   - To keep "Launching soon.", leave the line as it is now:
+     `<span id="launch">soon</span>`.
+   - To count down, replace that `span` with a `time` element that has the launch time in `datetime` and the date, as
+     you want it shown, between the tags:
      `<time id="launch" datetime="2027-03-01T09:00:00+01:00">1 March 2027</time>`.
      Once that time has passed, the page says "Almost there — check back shortly."
 

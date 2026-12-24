@@ -3,7 +3,7 @@
   var timer = document.getElementById('timer');
   var text = document.getElementById('launch-text');
   if (!time || !timer || !text) return;
-  // If the launch date is empty or the browser cannot read it, the script stops here and the
+  // Without a launch date, or with one that the browser cannot read, the script stops here and the
   // plain line stays on the page as it is written in the HTML.
   var target = Date.parse(time.getAttribute('datetime') || '');
   if (isNaN(target)) return;

@@ -15,19 +15,23 @@
     </header>
 
     <section class="launch" aria-label="Launch">
-      <!-- The page has two modes. While the launch date is empty, as it is now, the page says
-           "Launching soon." To show a countdown instead, put the launch time in the datetime
-           attribute and the date as you want it shown between the time tags, for example
-           datetime="2027-03-01T09:00:00+01:00" and 1 March 2027. With JavaScript switched off,
-           visitors see only this line. -->
-      <p id="launch-text">Launching <time id="launch" datetime="">soon</time>.</p>
+      <!-- The page has two modes. As it is now, it says "Launching soon." To show a countdown
+           instead, replace the span with a time element that has the launch time in its datetime
+           attribute and the date, as you want it shown, between its tags, for example
+           <time id="launch" datetime="2027-03-01T09:00:00+01:00">1 March 2027</time>.
+           With JavaScript switched off, visitors see only this line. -->
+      <p id="launch-text">Launching <span id="launch">soon</span>.</p>
 
-      <dl class="timer" id="timer" role="timer" aria-label="Time remaining until launch" hidden>
-        <div><dt>days</dt><dd data-unit="days">00</dd></div>
-        <div><dt>hours</dt><dd data-unit="hours">00</dd></div>
-        <div><dt>minutes</dt><dd data-unit="minutes">00</dd></div>
-        <div><dt>seconds</dt><dd data-unit="seconds">00</dd></div>
-      </dl>
+      <!-- The timer has an element of its own around the list, because a dl may not take that
+           role. -->
+      <div id="timer" role="timer" aria-label="Time remaining until launch" hidden>
+        <dl class="timer">
+          <div><dt>days</dt><dd data-unit="days">00</dd></div>
+          <div><dt>hours</dt><dd data-unit="hours">00</dd></div>
+          <div><dt>minutes</dt><dd data-unit="minutes">00</dd></div>
+          <div><dt>seconds</dt><dd data-unit="seconds">00</dd></div>
+        </dl>
+      </div>
     </section>
 
     <p>Get in touch: <a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a></p>

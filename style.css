@@ -1,7 +1,7 @@
 :root {
   --bg: #fafaf9;
   --fg: #1a1a1a;
-  --muted: #6b6b6b;
+  --muted: #565656;
   --rule: #e4e4e2;
 }
 @media (prefers-color-scheme: dark) {
@@ -53,9 +53,6 @@ a:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; border-radi
   gap: 16px;
   margin: 0;
 }
-/* The display: grid on .timer would otherwise override the browser's hiding of the hidden
-   attribute, so the countdown boxes would show with JavaScript switched off. */
-.timer[hidden] { display: none; }
 .timer div { display: flex; flex-direction: column-reverse; gap: 6px; }
 .timer dd {
   margin: 0;
