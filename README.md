@@ -23,14 +23,18 @@ then see the launch date as plain text instead of a countdown.
 
 Open `index.html` and make three changes:
 
-1. Replace `[YOUR NAME]` in the page title and the heading.
-2. Replace `hello@yourdomain.com` with your own email address.
+1. Replace `[YOUR NAME]` in all three places: the page title, the `description` that search engines and link previews
+   show, and the heading.
+2. Replace `hello@yourdomain.com` with your own email address, both in the `mailto:` link and in the text that visitors
+   see.
 3. Decide whether you want a countdown.
    - To keep "Launching soon.", leave the line as it is now:
      `<span id="launch">soon</span>`.
    - To count down, replace that `span` with a `time` element that has the launch time in `datetime` and the date, as
      you want it shown, between the tags:
      `<time id="launch" datetime="2027-03-01T09:00:00+01:00">1 March 2027</time>`.
+     Keep the time zone (`+01:00` here) in `datetime`, because without it the browser reads a time as the visitor's
+     local time and a date alone as midnight UTC.
      Once that time has passed, the page says "Almost there — check back shortly."
 
 To change the colours, edit the variables at the top of `style.css`. They have a light and a dark set.
